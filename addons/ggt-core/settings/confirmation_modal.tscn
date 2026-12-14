@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://umnufqxdcx3o" path="res://addons/ggt-core/settings/confirmation_modal.gd" id="1_mqv1m"]
 
-[node name="ConfirmationModal" type="ColorRect" unique_id=2109052131]
+[node name="ConfirmationModal" type="ColorRect" unique_id=2109052131 node_paths=PackedStringArray("label", "confirm_button", "cancel_button")]
 top_level = true
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,6 +11,9 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.5)
 script = ExtResource("1_mqv1m")
+label = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/Label")
+confirm_button = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/ConfirmButton")
+cancel_button = NodePath("CenterContainer/PanelContainer/MarginContainer/VBoxContainer/HBoxContainer/CancelButton")
 
 [node name="CenterContainer" type="CenterContainer" parent="." unique_id=28791456]
 layout_mode = 1
