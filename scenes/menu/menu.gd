@@ -37,7 +37,8 @@ func _on_ExitButton_pressed() -> void:
 		})
 		await transitions.anim.animation_finished
 		await get_tree().create_timer(0.3).timeout
-	get_tree().quit()
+	get_tree().root.propagate_notification(NOTIFICATION_WM_CLOSE_REQUEST)
+    get_tree().quit()
 
 
 func _on_settings_button_pressed() -> void:
